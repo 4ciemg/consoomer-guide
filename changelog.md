@@ -2,6 +2,14 @@
 
 All changes since January 2nd 2026, the date of the shopping guide transfer. The exchange is detailed in the [IEMGazette]().
 
+*22/12/2026*
+- Added a marker for discontinued products (~~slashed through~~).
+- Added Tinhifi C0 to the [Bullet Style Wire-Down IEMs](https://consoomer-guide.pages.dev/bullet-style-wire-down-iems/) *Honorable Mentions*.
+- Added JadeAudio Jiezi, Qudelix 5K Plus, FiiO Snowsky Retro Nano, TRN Black Pearl, Truthear KeyX, and EPZ TP35 Pro to the [Dongles (USB-C DAC & AMP)](https://consoomer-guide.pages.dev/dongles-(usb-c-dac-amp)/) *General Recommendations*, Tanchjim Space 2 to *Honorable Mentions*. Demoted Fosi Audio DS2 and Qudelix 5K to *Honorable Mentions*. Removed Colorfly CDA-M1P, VE Odo, Softears S01.
+- Added NiceHCK C04 to the [Ear Tips](https://consoomer-guide.pages.dev/ear-tips/) *General Recommendations*.
+- Added the Aful Polar Night, Dunu Alpha 3, and BGVP DX7 to the [Flathead Earbuds](https://consoomer-guide.pages.dev/flathead-earbuds/) *Honorable Mentions*. Removed all sound descriptors for earbuds.
+- 
+
 *17/03/2026*
 - Added Sony IER-EX15C, Twistura Sigma, YU9 Fish9 to the [Bullet Style Wire-Down IEMs](https://consoomer-guide.pages.dev/bullet-style-wire-down-iems/) *Honorable Mentions*. Bumped up the Tanchjim Zero Ultima to *General Recommendations*.
 - Added 7Hz Elua Ultra to the [IEMs ($20 - $100)](https://consoomer-guide.pages.dev/iems-(20-100)/) *Honorable Mentions*. Bumped up the Tanchjim Bunny DSP to *General Recommendations*.
