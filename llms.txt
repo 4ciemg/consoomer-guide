@@ -1,0 +1,21 @@
+﻿# /iemg/ - In-Ear Monitor General Shopping Guide
+
+> Aesthetics, wearing comfort, and perceived sound quality are all matters of subjective experience. Ear anatomy, hearing ability, and preferences for sound tilt vary.
+
+- [/iemg/ - In-Ear Monitor General Shopping Guide](https://consoomer-guide.pages.dev/welcome.md): /iemg/ - In-Ear Monitor General Shopping Guide
+- [IEMs ($20 - $100)](https://consoomer-guide.pages.dev/iems-(20-100).md): Tangzu Wan'er S.G 2 (mild V) - $20
+- [IEMs ($110 - $200)](https://consoomer-guide.pages.dev/iems-(110-200).md): Simgot SuperMix 4 (Harman) - $150
+- [IEMs ($220 - $400)](https://consoomer-guide.pages.dev/iems-(220-400).md): Tanchjim Origin (mild V~) - $260
+- [IEMs ($440 - $1000)](https://consoomer-guide.pages.dev/iems-(440-1000).md): Xenns Mangird Top Pro (U-shape) - $500
+- [IEMs ($1100+)](https://consoomer-guide.pages.dev/iems-(1100).md): 64 Audio U4s (W-shape~) - $1100
+- [Custom IEMs (CIEM)](https://consoomer-guide.pages.dev/custom-iems-(ciem).md): 64 Audio, Campfire Audio, Craft Ears, Empire Ears, FATfreq, FiR Audio, FitEar, Hisenior, JH Audio, Noble Audio, qdc, SeeAudio, Softears, Ultimate Ears,
+- [Bullet Style Wire-Down IEMs](https://consoomer-guide.pages.dev/bullet-style-wire-down-iems.md): Tanchjim Zero Ultima DSP (mild V~) - $22
+- [Flathead Earbuds](https://consoomer-guide.pages.dev/flathead-earbuds.md): Faaeal Iris 2.0 (warm) - $10
+- [Cables](https://consoomer-guide.pages.dev/cables.md): Standard IEM cable length is 1.2 meters. Customized cables can be ordered by messaging ivipQ or XINHS stores on Aliexpress. Cable ear hooks can be reshaped with warm air for a better fit around your ears.
+- [Ear Tips](https://consoomer-guide.pages.dev/ear-tips.md): 7Hz H-07
+- [IEM Maintenance](https://consoomer-guide.pages.dev/iem-maintenance.md): Diagnosing a problem with your IEMs Source: Significant noise floor (background static / hiss) is a common symptom of inadequate sources paired with sensitive IEMs.
+- [Dongles (USB-C DAC & AMP)](https://consoomer-guide.pages.dev/dongles-(usb-c-dac-amp).md): Non-EU Apple dongle (#) - $10
+- [Digital Audio Players (DAP) & Portable Music Players (PMP)](https://consoomer-guide.pages.dev/digital-audio-players-(dap)-portable-music-players-(pmp).md): FiiO Snowsky Echo Mini - $50
+- [When and Where to Buy](https://consoomer-guide.pages.dev/when-and-where-to-buy.md): 3/28: Aliexpress Anniversary 6/18: Mid-Year 7/8-7/11: Amazon Prime Day 11/11: Singles' Day Late November: Black Friday & Cyber Monday December: Christmas
+- [Helpful External Links](https://consoomer-guide.pages.dev/helpful-external-links.md): Introductory Overviews for Audio Noobs youtube.com/watch?v=kQOHx1nSc50 youtube.com/watch?v=1YUdNFLefVk
+- [Changelog](https://consoomer-guide.pages.dev/changelog.md): All changes since January 2nd 2026, the date of the shopping guide transfer. The exchange is detailed in the IEMGazette.
