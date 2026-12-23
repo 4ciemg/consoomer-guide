@@ -8,17 +8,20 @@ order: 93
 
 ### *General Recommendations*
 
-- Faaeal Iris 2.0 (warm) - $10
-- NiceHCK YDX (bright) - $15
+- Faaeal Iris 2.0 - $10
+- NiceHCK YDX - $15
 
 ### *Honorable Mentions*
 
-- Blue Vido (warm) - $5
-- RY4S mmcx (warm) - $10
-- VE Monk Plus (bright) - $10
-- NiceHCK EB2S (bright) - $15
-- Qian 39 (warm) - $15
-- FiiO FF1 (warm) - $20
-- Apple EarPods (warm) - $20
-- Faaeal Rosemary (warm) - $20
-- Yincrow X6 (warm) - $20
+- Blue Vido - $5
+- RY4S MMCX - $10
+- VE Monk Plus - $10
+- NiceHCK EB2S - $15
+- Qian 39 - $15
+- FiiO FF1 - $20
+- Apple EarPods - $20
+- Faaeal Rosemary - $20
+- Yincrow X6 - $20
+- Dunu Alpha 3 - $80
+- AFUL Polar Night - $180
+- BGVP DX7 - $100
