@@ -16,7 +16,7 @@ order: 93
 - Blue Vido - $5
 - RY4S MMCX - $10
 - VE Monk Plus - $10
-- NiceHCK EB2S - $15
+- NiceHCK EB2S (Pro) - $15
 - Qian 39 - $15
 - FiiO FF1 - $20
 - Apple EarPods - $20
