@@ -18,6 +18,7 @@ Metal shells are prone to moisture condensation and clogged filters. This does n
 Within sub-categories, names are primarily listed by price (low to high) or alphabetically (A to Z).
 Sound descriptors given for IEMs are weak approximations. Refer to frequency response graphs for better insight. 
 A tilde "~" denotes if adjustable sound tuning is advertised (e.g., exchangeable nozzles, DIP switch, impedance adapter, or DSP cable).
+Products that have are ~~slashed~~ are discontinued.
 There are resources for newcomers, sister sites for EQ and community impressions, and more in the Helpful External Links section.
 !!!
 
