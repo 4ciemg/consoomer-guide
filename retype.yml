@@ -1,6 +1,8 @@
 branding:
   title: /iemg/ Shopping Guide
-  icon: 
+  logo: ./icon.png  
+  
+favicon: ./icon.png  
 
 links:
   - text: Old Shopping Guide
