@@ -9,21 +9,26 @@ order: 89
 ### *General Recommendations*
 
 - Non-EU Apple dongle (#) - $10
-- Fosi Audio DS2 2024 / Moondrop Dawn Pro 2 (+) / EPZ TP35 Pro (+) - $60
-- Qudelix 5K (#+%) - $110
+- JadeAudio JIEZI (#+) - $18
+- Truthear KeyX (#+) - $30
+- TRN Black Pearl (#+) - $40
+- EPZ TP35 Pro (#+) - $60
+- FiiO Snowsky Retro Nano (#+%) - $60
+- Qudelix 5K Plus (#+%) - $139
 
 ### *Honorable Mentions*
 
-- VE Odo (#) - $10
-- Softears S01 (#) - $25
 - Jcally JM20 - $25
 - FiiO Snowsky Melody (#+) - $40
 - Tanchjim Stargate 2 (#+) - $40
 - HiBy W3 II (#+%) - $50
+- Fosi Audio DS2 2024 - $60
 - Colorfly CDA-M1P - $80
+- Tanchjim Space 2 (#+) - $90
 - FiiO KA15 (#+) - $100
 - Shanling Onix Alpha XI1 - $110
 - Tanchjim Luna - $130
+- Qudelix 5K Plus (#+%) - $140
 
 
 A number sign "#" denotes in-line mic support.
