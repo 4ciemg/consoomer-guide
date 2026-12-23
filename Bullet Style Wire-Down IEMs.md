@@ -21,5 +21,5 @@ order: 94
 - Twistura Sigma (mid-centric) - $66
 - YU9 Fish9 (mid-centric) - $80
 - ~~Tanchjim Tanya (warm) - $25~~
-- ~~Tanchjim One DSP (mild V~) - $30~~
+- ~~Tanchjim One DSP (mild V\~) - $30~~
 
