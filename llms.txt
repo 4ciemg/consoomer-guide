@@ -10,7 +10,7 @@
 - [IEMs ($1100+)](https://consoomer-guide.pages.dev/iems-(1100).md): 64 Audio U4s (W-shape~) - $1100
 - [Custom IEMs (CIEM)](https://consoomer-guide.pages.dev/custom-iems-(ciem).md): 64 Audio, Campfire Audio, Craft Ears, Empire Ears, FATfreq, FiR Audio, FitEar, Hisenior, JH Audio, Noble Audio, qdc, SeeAudio, Softears, Ultimate Ears,
 - [Bullet Style Wire-Down IEMs](https://consoomer-guide.pages.dev/bullet-style-wire-down-iems.md): Tanchjim Zero Ultima DSP (mild V~) - $22
-- [Flathead Earbuds](https://consoomer-guide.pages.dev/flathead-earbuds.md): Faaeal Iris 2.0 (warm) - $10
+- [Flathead Earbuds](https://consoomer-guide.pages.dev/flathead-earbuds.md): Faaeal Iris 2.0 - $10
 - [Cables](https://consoomer-guide.pages.dev/cables.md): Standard IEM cable length is 1.2 meters. Customized cables can be ordered by messaging ivipQ or XINHS stores on Aliexpress. Cable ear hooks can be reshaped with warm air for a better fit around your ears.
 - [Ear Tips](https://consoomer-guide.pages.dev/ear-tips.md): 7Hz H-07
 - [IEM Maintenance](https://consoomer-guide.pages.dev/iem-maintenance.md): Diagnosing a problem with your IEMs Source: Significant noise floor (background static / hiss) is a common symptom of inadequate sources paired with sensitive IEMs.
