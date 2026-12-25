@@ -14,7 +14,7 @@ order: 89
 - TRN Black Pearl (#+) - $40
 - EPZ TP35 Pro (#+) - $60
 - FiiO Snowsky Retro Nano (#+%) - $60
-- Qudelix 5K Plus (#+%) - $139
+- Qudelix 5K Plus (#+%) - $140
 
 ### *Honorable Mentions*
 
@@ -28,7 +28,7 @@ order: 89
 - FiiO KA15 (#+) - $100
 - Shanling Onix Alpha XI1 - $110
 - Tanchjim Luna - $130
-- Qudelix 5K Plus (#+%) - $140
+- ~~Qudelix 5K Plus (#+%) - $110~~
 
 
 A number sign "#" denotes in-line mic support.
