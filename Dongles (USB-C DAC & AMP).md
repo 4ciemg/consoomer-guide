@@ -22,7 +22,7 @@ order: 89
 - FiiO Snowsky Melody (#+) - $40
 - Tanchjim Stargate 2 (#+) - $40
 - HiBy W3 II (#+%) - $50
-- Fosi Audio DS2 2024 - $60
+- Fosi Audio DS2 2024 (#) - $60
 - Colorfly CDA-M1P - $80
 - Tanchjim Space 2 (#+) - $90
 - FiiO KA15 (#+) - $100
