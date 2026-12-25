@@ -19,11 +19,11 @@
 - Tanchjim Stargate 2 (#+) - $40
 - HiBy W3 II (#+%) - $50
 - Fosi Audio DS2 2024 (#) - $60
-- Colorfly CDA-M1P - $80
 - Tanchjim Space 2 (#+) - $90
 - FiiO KA15 (#+) - $100
 - Shanling Onix Alpha XI1 - $110
 - Tanchjim Luna - $130
+- ~~Colorfly CDA-M1P - $80~~
 - ~~Qudelix 5K Plus (#+%) - $110~~
 
 A number sign "#" denotes in-line mic support.
